@@ -1,0 +1,44 @@
+---
+title: "Productive React Patterns in 2025"
+date: "2025-08-30"
+category: "React"
+tags: ["react", "patterns", "state-management"]
+excerpt: "Pragmatic patterns that speed up delivery without overengineering."
+cover: "/images/react-patterns.png"
+author: "Arslan Javed"
+---
+
+React keeps evolving, but the best patterns remain simple and testable. Here are patterns I keep using for fast, maintainable features.
+
+## 1. Co-locate state with usage
+
+Lift state only when multiple components need it. Otherwise, keep state as local as possible to avoid unnecessary prop drilling and re-renders.
+
+```tsx
+function SearchBox({ onChange }: { onChange: (q: string) => void }) {
+  const [q, setQ] = useState('');
+  return (
+    <input value={q} onChange={(e) => { setQ(e.target.value); onChange(e.target.value); }} />
+  );
+}
+```
+
+## 2. Derive, don’t duplicate
+
+If a value can be derived from existing state, don’t store it separately. Use `useMemo` for expensive derivations.
+
+## 3. Server-first data
+
+With React Server Components and Next.js App Router, prefer server data fetching and pass plain props to clients.
+
+## 4. Lightweight global state
+
+Reach for context or simple stores before heavy libraries. Many apps don’t need more.
+
+## 5. Escape hatches
+
+Keep escape hatches: a simple event bus, a debounce helper, a retry utility. These small tools save a lot of time.
+
+## Wrap-up
+
+Stay boring. Local state, clear data flow, minimal dependencies. The boring codebase ships features faster.

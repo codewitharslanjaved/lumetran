@@ -1,0 +1,63 @@
+---
+title: "MDX: The Power of Markdown + JSX"
+date: "2025-08-28"
+tags: ["mdx", "content"]
+category: "Tech"
+excerpt: "Write rich interactive blog posts using MDX in Next.js."
+cover: "/images/markdown.png"
+author: "Arslan Javed"
+---
+
+# MDX: The Power of Markdown + JSX
+
+MDX is a powerful format that combines the simplicity of Markdown with the flexibility of JSX components. This allows you to create rich, interactive content for your blog posts.
+
+## What is MDX?
+
+MDX stands for **Markdown + JSX**. It's a format that lets you seamlessly write JSX in your Markdown documents. This means you can:
+
+- Write regular Markdown content
+- Import and use React components
+- Create interactive elements
+- Build rich, engaging blog posts
+
+## Benefits of Using MDX
+
+### 1. **Simplicity**
+Write content in familiar Markdown syntax while having the power of React components at your disposal.
+
+### 2. **Interactivity**
+Add interactive elements like buttons, forms, and custom components directly in your content.
+
+### 3. **Flexibility**
+Combine static content with dynamic components for a rich user experience.
+
+## Example Usage
+
+Here's how you can use MDX in your Next.js blog:
+
+```jsx
+import { BlogCard } from '../components/BlogCard'
+
+# My Blog Post
+
+This is regular Markdown content.
+
+<BlogCard 
+  title="Example Post"
+  excerpt="This is an embedded component!"
+/>
+
+Back to regular Markdown.
+```
+
+## Getting Started
+
+To use MDX in your Next.js project:
+
+1. Install the necessary packages
+2. Configure your `next.config.js`
+3. Create `.mdx` files in your posts directory
+4. Render them using `next-mdx-remote` or similar
+
+MDX opens up endless possibilities for creating engaging, interactive blog content that goes beyond traditional static posts.
